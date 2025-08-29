@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Majumder - IT Graduate & Cyber Security Specialist</title>
+    <meta name="description" content="Rohit Majumder - IT Graduate specializing in Cyber Security and Full-Stack Development. M.Sc. in IT with expertise in security analysis, penetration testing, and web development.">
+    <meta property="og:title" content="Rohit Majumder - IT Graduate & Cyber Security Specialist">
+    <meta property="og:description" content="IT Graduate with expertise in Cyber Security and Full-Stack Development">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./assets/profile-photo.jpg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Rohit Majumder</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-hamburger" id="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content animate-on-scroll">
+                <h1 class="hero-title">
+                    <span class="hero-text-line">Passionate About Creating</span>
+                    <span class="hero-text-line text-gradient">Secure Digital Experiences</span>
+                </h1>
+                <p class="hero-description fade-in-delay-1">
+                    IT Graduate specializing in Cyber Security with a strong foundation in full-stack development. 
+                    Combining security expertise with modern web technologies to build robust, secure applications.
+                </p>
+                <p class="hero-subdescription fade-in-delay-2">
+                    Recently completed M.Sc. in IT (Cyber Security) with CGPA 8.19, bringing both academic excellence 
+                    and hands-on project experience to solve real-world security challenges.
+                </p>
+                
+                <div class="hero-buttons fade-in-delay-3">
+                    <button class="btn btn-primary btn-animated" onclick="scrollToSection('projects')">
+                        <i class="fas fa-code"></i> View Projects
+                    </button>
+                    <button class="btn btn-outline btn-animated" onclick="scrollToSection('contact')">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements Animation -->
+        <div class="floating-elements">
+            <div class="floating-element floating-1"></div>
+            <div class="floating-element floating-2"></div>
+            <div class="floating-element floating-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-grid">
+                <!-- Profile Card -->
+                <div class="profile-card animate-on-scroll slide-in-left">
+                    <div class="profile-image-wrapper">
+                        <img src="./assets/profile-photo.jpg" alt="Rohit Majumder" class="profile-image">
+                        <div class="profile-image-overlay"></div>
+                    </div>
+                    <h3 class="profile-name">Rohit Majumder</h3>
+                    <p class="profile-role">IT Graduate & Cyber Security Specialist</p>
+                    
+                    <div class="contact-pills">
+                        <div class="contact-pill animate-pill">
+                            <i class="fas fa-envelope"></i>
+                            <span>rohitmkt08@gmail.com</span>
+                        </div>
+                        <div class="contact-pill animate-pill">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Haringhata, Nadia, 741221</span>
+                        </div>
+                        <div class="contact-pill animate-pill">
+                            <i class="fab fa-linkedin"></i>
+                            <span>rohit-majumder08</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bio Content -->
+                <div class="bio-content animate-on-scroll slide-in-right">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="bio-text">
+                        Highly motivated IT graduate with a strong academic foundation in Information Technology 
+                        and specialized expertise in Cyber Security. Recently completed an M.Sc. in IT (Cyber Security) 
+                        from MAKAUT with an impressive CGPA of 8.19, building upon a solid B.Sc. foundation with CGPA 8.92.
+                    </p>
+                    <p class="bio-text">
+                        My passion lies at the intersection of cybersecurity and development, where I apply academic 
+                        knowledge and hands-on project experience to contribute effectively in IT roles. Through various 
+                        internships and personal projects, I've developed proficiency in both security analysis and 
+                        full-stack development.
+                    </p>
+                    <p class="bio-text">
+                        Eager to apply my problem-solving skills, technical expertise, and fresh perspective to tackle 
+                        real-world challenges in cybersecurity, software development, and digital innovation. I believe 
+                        in continuous learning and staying updated with the latest security threats and development practices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume-section">
+        <div class="resume-container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Resume</h2>
+                <p class="section-description">
+                    Explore my qualifications, experience, and technical expertise below.
+                </p>
+            </div>
+            
+            <div class="resume-content">
+                <div class="skills-section animate-on-scroll fade-in-up">
+                    <h3>Key Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category skill-animate">
+                            <h4>Cyber Security</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">SQL Injection Detection</span>
+                                <span class="skill-tag">Security Analysis</span>
+                                <span class="skill-tag">Penetration Testing</span>
+                                <span class="skill-tag">Vulnerability Assessment</span>
+                            </div>
+                        </div>
+                        <div class="skill-category skill-animate">
+                            <h4>Programming</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">SQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-category skill-animate">
+                            <h4>Web Development</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">HTML/CSS</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Bootstrap</span>
+                                <span class="skill-tag">Django</span>
+                                <span class="skill-tag">Database Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education Section -->
+                <div class="education-section animate-on-scroll fade-in-up">
+                    <h3>Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item timeline-animate">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Master of Science in Information Technology (Cyber Security)</h4>
+                                    <span class="timeline-date">2025</span>
+                                </div>
+                                <p class="timeline-subtitle">Maulana Abul Kalam Azad University of Technology, West Bengal</p>
+                                <p class="timeline-description">CGPA: 8.19 | Specialized in cybersecurity principles, threat analysis, and security implementation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item timeline-animate">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Bachelor of Science in Information Technology (Cyber Security)</h4>
+                                    <span class="timeline-date">2023</span>
+                                </div>
+                                <p class="timeline-subtitle">Maulana Abul Kalam Azad University of Technology, West Bengal</p>
+                                <p class="timeline-description">CGPA: 8.92 | Strong foundation in IT fundamentals and cybersecurity basics</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item timeline-animate">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Higher Secondary (10+2)</h4>
+                                    <span class="timeline-date">2020</span>
+                                </div>
+                                <p class="timeline-subtitle">Bardhanpara Gopal Academy</p>
+                                <p class="timeline-description">Percentage: 80.00 | Science stream with focus on mathematics and computer science</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience Section -->
+                <div class="experience-section animate-on-scroll fade-in-up">
+                    <h3>Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item timeline-animate">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Full Stack Development Intern</h4>
+                                    <span class="timeline-date">2022</span>
+                                </div>
+                                <p class="timeline-subtitle">Anovatech Institute Crystalline Technology PVT. LTD.</p>
+                                <p class="timeline-description">Developed UI using HTML, CSS, and JavaScript. Created server-side logic and databases using Django.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item timeline-animate">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Web Development Intern</h4>
+                                    <span class="timeline-date">2022</span>
+                                </div>
+                                <p class="timeline-subtitle">Let's Grow More</p>
+                                <p class="timeline-description">Developed responsive websites using HTML, CSS, JavaScript. Focused on performance optimization and clean code practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Download Resume Button at the end -->
+                <div class="download-section animate-on-scroll fade-in-up">
+                    <a href="./assets/resume.pdf" download class="btn btn-primary download-btn btn-animated">
+                        <i class="fas fa-download"></i> Download Complete Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="projects-container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">
+                    A showcase of my work spanning cybersecurity tools and web development applications.
+                </p>
+            </div>
+            
+            <div class="projects-controls animate-on-scroll fade-in-up">
+                <div class="projects-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="security">Cyber Security</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="tools">Tools & Utilities</button>
+                </div>
+                
+                <div class="search-container">
+                    <input type="text" id="project-search" placeholder="Search projects..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project 1: SQL Injection Detection -->
+                <div class="project-card animate-on-scroll project-animate" data-category="security" data-title="sql injection attack detection">
+                    <div class="project-image">
+                        <img src="./assets/project-sql-injection.png" alt="SQL Injection Attack Detection System">
+                        <div class="project-overlay">
+                            <button class="btn btn-small" onclick="openProjectModal('sql-injection')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SQL Injection Attack Detection</h3>
+                        <p class="project-description">
+                            Advanced intrusion detection system using Naive Bayes, Scapy, and sklearn to identify 
+                            SQL injection attacks with engineered features for packet-time delay anomaly detection.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Naive Bayes</span>
+                            <span class="tech-tag">Scapy</span>
+                            <span class="tech-tag">sklearn</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Password Manager -->
+                <div class="project-card animate-on-scroll project-animate" data-category="security tools" data-title="secure password manager">
+                    <div class="project-image">
+                        <img src="./assets/project-password-manager.png" alt="Password Manager Application">
+                        <div class="project-overlay">
+                            <button class="btn btn-small" onclick="openProjectModal('password-manager')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Secure Password Manager</h3>
+                        <p class="project-description">
+                            Full-stack password management solution with encrypted credential storage, intuitive UI 
+                            design for seamless storage and retrieval using Caesar Cipher encryption.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Caesar Cipher</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Payroll Management -->
+                <div class="project-card animate-on-scroll project-animate" data-category="web" data-title="payroll management system">
+                    <div class="project-image">
+                        <img src="./assets/project-payroll-system.png" alt="Payroll Management System">
+                        <div class="project-overlay">
+                            <button class="btn btn-small" onclick="openProjectModal('payroll-system')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Payroll Management System</h3>
+                        <p class="project-description">
+                            Comprehensive frontend application for managing payroll, attendance, and salary calculations 
+                            with an intuitive user interface for easy navigation and data management.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Data Management</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Image Watermarking Tool -->
+                <div class="project-card animate-on-scroll project-animate" data-category="tools" data-title="image watermarking tool">
+                    <div class="project-image">
+                        <img src="./assets/project-watermarking-tool.png" alt="Image Watermarking Tool">
+                        <div class="project-overlay">
+                            <button class="btn btn-small" onclick="openProjectModal('watermarking-tool')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Image Watermarking Tool</h3>
+                        <p class="project-description">
+                            Interactive web application enabling users to upload images and apply watermarks in text 
+                            or logo format, with real-time preview and download functionality.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Canvas API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-content animate-on-scroll fade-in-up">
+                <h2 class="contact-title">Let's Connect</h2>
+                <p class="contact-description">
+                    Ready to collaborate on exciting projects or discuss opportunities in cybersecurity and development. 
+                    I'd love to hear from you!
+                </p>
+                
+                <div class="contact-methods">
+                    <a href="mailto:rohitmkt08@gmail.com" class="contact-method contact-animate">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>Email</h4>
+                            <span>rohitmkt08@gmail.com</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://linkedin.com/in/rohit-majumder08" target="_blank" class="contact-method contact-animate">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>LinkedIn</h4>
+                            <span>Connect with me professionally</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://github.com/rohit-majumder08" target="_blank" class="contact-method contact-animate">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>GitHub</h4>
+                            <span>Check out my code repositories</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://x.com/rohit_majumder" target="_blank" class="contact-method contact-animate">
+                        <div class="contact-icon">
+                            <i class="fab fa-x-twitter"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>X (Twitter)</h4>
+                            <span>Stay updated with my thoughts</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content animate-on-scroll fade-in-up">
+                <div class="social-links">
+                    <a href="mailto:rohitmkt08@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/rohit-majumder08" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/rohit-majumder08" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://x.com/rohit_majumder" target="_blank" class="social-link">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                </div>
+                <p class="copyright">
+                    © 2025 Rohit Majumder. All rights reserved. Built with passion for security and innovation.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
